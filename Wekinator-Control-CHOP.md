@@ -4,7 +4,7 @@
 
 ### Summary
 
-The **Wekinator OSC Bridge CHOP** is a fully scriptable, fault-tolerant TouchDesigner Script CHOP that enables robust real-time communication with [[Wekinator](http://www.wekinator.org/)]. It provides a complete OSC interface for training, running, and managing machine learning models directly from TouchDesigner, making it ideal for HCI prototyping, live performances, and interactive installations.
+The **Wekinator OSC Bridge CHOP** is a fully scriptable, fault-tolerant TouchDesigner Script CHOP that enables robust real-time communication with [Wekinator](http://www.wekinator.org/). It provides a complete OSC interface for training, running, and managing machine learning models directly from TouchDesigner, making it ideal for HCI prototyping, live performances, and interactive installations.
 
 This CHOP includes low-level OSC socket communication, advanced control over DTW gestures, model selection, name assignment, and input-output management — all without requiring external Python dependencies.
 
